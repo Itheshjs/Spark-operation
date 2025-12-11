@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  spark-app:
+    build: ./backend
+    ports:
+      - "4567:4567"
+    volumes:
+      - ./backend:/app
+    environment:
+      - SPARK_MODE=client
+      - SPARK_RPC_AUTHENTICATION_ENABLED=no
+      - SPARK_RPC_ENCRYPTION_ENABLED=no
+      - SPARK_LOCAL_STORAGE_ENCRYPTION_ENABLED=no
+      - SPARK_SSL_ENABLED=no

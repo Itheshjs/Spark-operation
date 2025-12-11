@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Sales Summary</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js for data visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Product Sales Summary</h1>
+        
+        <!-- File Upload Section -->
+        <div class="upload-section">
+            <h2>Upload Sales Data</h2>
+            <input type="file" id="csvFile" accept=".csv" />
+            <button id="uploadButton">Upload and Analyze</button>
+        </div>
+        
+        <!-- Load Existing Data Section -->
+        <div class="load-section">
+            <h2>Or Load Existing Data</h2>
+            <button id="loadButton">Load Summary</button>
+            <button id="loadYearlyButton">Load Yearly Summary</button>
+            <button id="loadYearlyProductButton">Load Yearly Product Summary</button>
+        </div>
+        
+        <!-- Results Table -->
+        <table id="summaryTable">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Total Quantity</th>
+                    <th>Total Revenue</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Data will be loaded here -->
+            </tbody>
+        </table>
+        
+        <!-- Yearly Visualization Section -->
+        <div class="chart-container">
+            <h2>Yearly Sales Visualization</h2>
+            <canvas id="yearlyChart" width="400" height="200"></canvas>
+        </div>
+        
+        <!-- Yearly Product Visualization Section -->
+        <div class="chart-container">
+            <h2>Yearly Product Sales Visualization</h2>
+            <canvas id="yearlyProductChart" width="400" height="200"></canvas>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
